@@ -23,7 +23,6 @@ Rhy Engine is a modular, C++17 game/application engine designed for flexibility 
 Cloning the Repository
 ```
 git clone --recurse-submodules https://github.com/xTriplex/Rhy.git 
-cd rhy-engine
 ```
 
 
